@@ -1,0 +1,20 @@
+{
+  "name": "submarine-descent-video",
+  "version": "1.0.0",
+  "description": "A Remotion video of a submarine descending through marine trench layers",
+  "scripts": {
+    "start": "npx remotion studio",
+    "build": "npx remotion render SubmarineDescentVideo out/video.mp4",
+    "upgrade": "npx remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.242",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.242"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "typescript": "^5.6.3"
+  }
+}
